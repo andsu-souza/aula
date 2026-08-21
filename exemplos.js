@@ -95,7 +95,9 @@ frutas.splice(1, 2, 'Pessego');
 console.log(frutas);
 
 frutas.splice(1, 0, 'Mulango');
-console.log(frutas);const numeros = [1, 2, 3, 4];
+console.log(frutas);
+
+const numeros = [1, 2, 3, 4];
 
 const pares = numeros.filter(n => n % 2 == 0);
 console.log(pares);
