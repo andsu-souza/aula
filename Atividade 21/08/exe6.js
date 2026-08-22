@@ -1,5 +1,5 @@
 const nomes = ['Anderson', 'Biel', 'Carlos', 'Douglas', 'Emerson'];
 
-letras.forEach(nomes => {
-    console.log('Olá, ${nome}');
+nomes.forEach(nome => {
+    console.log(`Olá, ${nome}`);
 });
